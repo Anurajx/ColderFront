@@ -1,28 +1,67 @@
 @import url('https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&display=swap');
 
 :root {
-  --black: #111111;
-  --white: #ffffff;
+  /* Core brand colors */
   --pink: #ff52d9;
   --yellow: #ffeb3b;
   --blue: #4facfe;
-  --purple: #aa3bff;
   --green: #00e676;
-  --bg-color: #fdfaf6;
   
-  --neo-border: 3px solid var(--black);
-  --neo-shadow: 4px 4px 0px var(--black);
-  --neo-shadow-hover: 2px 2px 0px var(--black);
-  --neo-shadow-active: 0px 0px 0px var(--black);
+  /* Semantic Light Mode */
+  --bg-color: #fdfaf6;
+  --surface-bg: #ffffff;
+  
+  --text-main: #111111;
+  --text-muted: #555555;
+  --text-on-accent: #111111; /* Guaranteed legible text on bright neon accents */
+  
+  --border-color: #111111;
+  --shadow-color: #111111;
+  
+  --mockup-bg: #f8f8f8;
+  --line-bg: #e0e0e0;
+  
+  --footer-bg: #111111;
+  --footer-text: #e0e0e0;
+
+  --neo-border: 3px solid var(--border-color);
+  --neo-shadow: 4px 4px 0px var(--shadow-color);
+  --neo-shadow-hover: 2px 2px 0px var(--shadow-color);
+  --neo-shadow-active: 0px 0px 0px var(--shadow-color);
 
   --font-main: 'Outfit', sans-serif;
+}
+
+[data-theme='dark'] {
+  --pink: #ff7be2;
+  --yellow: #fff066;
+  --blue: #6ec0ff;
+  --green: #33ffa0;
+  
+  /* Semantic Dark Mode */
+  --bg-color: #080808;
+  --surface-bg: #141414;
+  
+  --text-main: #f5f5f5;
+  --text-muted: #a0a0a0;
+  --text-on-accent: #111111; /* Accents stay bright, so text on them MUST stay dark! */
+  
+  /* Perfecting Neo-pop dark borders/shadows */
+  --border-color: #333333; /* Darker borders provide definition against dark backgrounds... */
+  --shadow-color: #f5f5f5; /* ...while the shadows become pure off-white for the neo-pop effect! */
+  
+  --mockup-bg: #1a1a1a;
+  --line-bg: #2a2a2a;
+  
+  --footer-bg: #050505;
+  --footer-text: #a0a0a0;
 }
 
 body {
   margin: 0;
   font-family: var(--font-main);
   background-color: var(--bg-color);
-  color: var(--black);
+  color: var(--text-main);
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }

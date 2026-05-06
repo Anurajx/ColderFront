@@ -1,12 +1,23 @@
+import { useState, useEffect } from 'react';
 import './App.css';
-import { Terminal, Code, FileText, ArrowRight, Zap } from 'lucide-react';
+import { Terminal, Code, FileText, ArrowRight, Zap, Sun, Moon } from 'lucide-react';
 
 function App() {
+  const [isDark, setIsDark] = useState(false);
+
+  useEffect(() => {
+    if (isDark) {
+      document.documentElement.setAttribute('data-theme', 'dark');
+    } else {
+      document.documentElement.removeAttribute('data-theme');
+    }
+  }, [isDark]);
+
   return (
     <div className="app-container">
       <nav className="navbar">
         <div className="nav-logo">
-          <Terminal className="logo-icon" size={32} color="#000" strokeWidth={3} />
+          <Terminal className="logo-icon" size={32} color="currentColor" strokeWidth={3} />
           <span>COLDER</span>
         </div>
         <div className="nav-links">
@@ -14,7 +25,12 @@ function App() {
           <a href="#pricing">Pricing</a>
           <a href="#faq">FAQ</a>
         </div>
-        <button className="neo-btn nav-cta">Login</button>
+        <div style={{ display: 'flex', gap: '1rem', alignItems: 'center' }}>
+          <button className="theme-toggle" onClick={() => setIsDark(!isDark)} aria-label="Toggle theme">
+            {isDark ? <Sun size={24} /> : <Moon size={24} />}
+          </button>
+          <button className="neo-btn nav-cta">Login</button>
+        </div>
       </nav>
 
       <main className="hero-section">
@@ -84,9 +100,9 @@ function App() {
               </div>
             </div>
           </div>
-          <div className="floating-element el-1"><Code size={40} fill="#ffeb3b" color="#000" strokeWidth={2}/></div>
-          <div className="floating-element el-2"><FileText size={48} fill="#ff52d9" color="#000" strokeWidth={2}/></div>
-          <div className="floating-element el-3"><Zap size={40} fill="#4facfe" color="#000" strokeWidth={2}/></div>
+          <div className="floating-element el-1"><Code size={40} fill="#ffeb3b" color="currentColor" strokeWidth={2}/></div>
+          <div className="floating-element el-2"><FileText size={48} fill="#ff52d9" color="currentColor" strokeWidth={2}/></div>
+          <div className="floating-element el-3"><Zap size={40} fill="#4facfe" color="currentColor" strokeWidth={2}/></div>
         </div>
       </main>
 
@@ -94,7 +110,7 @@ function App() {
         <div className="footer-top">
           <div className="footer-brand">
             <div className="nav-logo">
-              <Terminal className="logo-icon" size={32} color="#000" strokeWidth={3} />
+              <Terminal className="logo-icon" size={32} color="currentColor" strokeWidth={3} />
               <span>COLDER</span>
             </div>
             <p>Making resume building cool again.</p>
