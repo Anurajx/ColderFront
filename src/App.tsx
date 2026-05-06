@@ -100,11 +100,34 @@ function App() {
               </div>
             </div>
           </div>
-          <div className="floating-element el-1"><Code size={40} fill="#ffeb3b" color="currentColor" strokeWidth={2}/></div>
-          <div className="floating-element el-2"><FileText size={48} fill="#ff52d9" color="currentColor" strokeWidth={2}/></div>
-          <div className="floating-element el-3"><Zap size={40} fill="#4facfe" color="currentColor" strokeWidth={2}/></div>
+          <div className="floating-element el-1"><Code size={32} fill="#ffeb3b" color="currentColor" strokeWidth={2}/></div>
+          <div className="floating-element el-2"><FileText size={40} fill="#ff52d9" color="currentColor" strokeWidth={2}/></div>
+          <div className="floating-element el-3"><Zap size={32} fill="#4facfe" color="currentColor" strokeWidth={2}/></div>
         </div>
       </main>
+
+
+
+      <section className="features-section" id="features">
+        <h2 className="section-title">How It Works</h2>
+        <div className="features-grid">
+          <div className="feature-card">
+            <div className="feature-icon blue"><Zap size={32} color="currentColor" /></div>
+            <h3>1. Connect</h3>
+            <p>Link your GitHub, LinkedIn, and LeetCode accounts securely in one click.</p>
+          </div>
+          <div className="feature-card">
+            <div className="feature-icon yellow"><Code size={32} color="currentColor" /></div>
+            <h3>2. Analyze</h3>
+            <p>Our AI automatically scans your repositories, problem-solving stats, and work history.</p>
+          </div>
+          <div className="feature-card">
+            <div className="feature-icon pink"><FileText size={32} color="currentColor" /></div>
+            <h3>3. Generate</h3>
+            <p>Instantly download a highly-optimized, beautifully formatted PDF resume.</p>
+          </div>
+        </div>
+      </section>
 
       <div className="marquee-container">
         <div className="marquee-content">
