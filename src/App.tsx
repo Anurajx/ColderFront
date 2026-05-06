@@ -106,6 +106,15 @@ function App() {
         </div>
       </main>
 
+      <div className="marquee-container">
+        <div className="marquee-content">
+          <span>BUILD YOUR RESUME ON AUTOPILOT • ZERO DATA ENTRY • SEAMLESS GITHUB INTEGRATION • AUTOMATIC LEETCODE SYNC • ATS OPTIMIZED • </span>
+          <span>BUILD YOUR RESUME ON AUTOPILOT • ZERO DATA ENTRY • SEAMLESS GITHUB INTEGRATION • AUTOMATIC LEETCODE SYNC • ATS OPTIMIZED • </span>
+          <span>BUILD YOUR RESUME ON AUTOPILOT • ZERO DATA ENTRY • SEAMLESS GITHUB INTEGRATION • AUTOMATIC LEETCODE SYNC • ATS OPTIMIZED • </span>
+          <span>BUILD YOUR RESUME ON AUTOPILOT • ZERO DATA ENTRY • SEAMLESS GITHUB INTEGRATION • AUTOMATIC LEETCODE SYNC • ATS OPTIMIZED • </span>
+        </div>
+      </div>
+
       <footer className="footer">
         <div className="footer-top">
           <div className="footer-brand">
